@@ -1,0 +1,81 @@
+0:02:28 Tab6 PageLoad
+0:02:29 Tab6 StartNav59 #google #typed
+0:02:29 Tab6 FinishNav59
+0:02:30 Memory Pressure: Moderate
+0:02:30 Tab6 StartNav60 #google #renderer-script #link
+0:02:30 Tab6 FinishNav60
+0:02:31 Tab6 PageLoad #google
+0:02:37 Tab6 StartNav61 #google #renderer-user #form_submit
+0:02:38 Tab6 FinishNav61
+0:02:38 Tab6 StartNav62 #google #renderer-script #link
+0:02:38 Tab6 FinishNav62
+0:02:39 Tab6 StartNav63 #google #renderer-user #link
+0:02:40 Tab6 StartNav64 #google #renderer-script #link
+0:02:40 Tab6 FinishNav64
+0:02:40 Memory Pressure: Moderate
+0:02:40 Tab6 PageLoad #google #failure
+0:02:40 Tab6 FinishNav63
+0:02:40 Tab6 StartNav65 #google #renderer-script #link
+0:02:40 Tab6 FinishNav65
+0:02:44 Tab6 StartNav66 #google #renderer-script #link
+0:02:44 Tab6 FinishNav66
+0:02:44 Tab6 PageLoad #google
+0:02:46 Widget Closed: StatusBubble
+0:02:46 Browser1 Close Tab6 at 1
+0:02:47 Tab1 StartNav67 #renderer-user #link
+0:02:48 Tab1 FinishNav67
+0:02:49 Tab1 PageLoad
+0:02:50 Memory Pressure: Moderate
+0:02:51 Tab1 StartNav68 #renderer-user #form_submit
+0:02:52 Tab1 FinishNav68
+0:02:53 Tab1 PageLoad
+0:02:55 Tab7 StartNav69 #auto_toplevel
+0:02:55 Widget Closed: StatusBubble
+0:02:55 Browser1 Insert active Tab7 at 1
+0:02:55 Tab7 FinishNav69
+0:02:55 Tab7 PageLoad
+0:02:55 Tab7 StartNav70 #google #typed
+0:02:56 Tab7 FinishNav70
+0:02:56 Tab7 StartNav71 #google #renderer-script #link
+0:02:56 Tab7 FinishNav71
+0:02:57 Tab7 PageLoad #google
+0:03:00 Memory Pressure: Moderate
+0:03:05 Tab7 StartNav72 #google #renderer-user #form_submit
+0:03:06 Tab7 FinishNav72
+0:03:06 Tab7 StartNav73 #google #renderer-script #link
+0:03:06 Tab7 FinishNav73
+0:03:07 Tab7 StartNav74 #google #renderer-user #link
+0:03:07 Tab7 PageLoad #google
+0:03:08 Tab7 FinishNav74
+0:03:08 Tab7 StartNav75 #google #renderer-script #link
+0:03:08 Tab7 FinishNav75
+0:03:10 Memory Pressure: Moderate
+0:03:11 Tab7 StartNav76 #google #renderer-script #link
+0:03:11 Tab7 FinishNav76
+0:03:11 Tab7 PageLoad #google
+0:03:12 Widget Closed: StatusBubble
+0:03:12 Browser1 Close Tab7 at 1
+0:03:12 Tab1 StartNav77 #renderer-user #link
+0:03:12 Tab1 FinishNav77
+0:03:13 Tab1 PageLoad
+0:03:16 Tab1 StartNav78 #renderer-user #form_submit
+0:03:17 Tab1 FinishNav78
+0:03:17 Tab1 PageLoad
+0:03:19 Tab8 StartNav79 #auto_toplevel
+0:03:19 Widget Closed: StatusBubble
+0:03:19 Browser1 Insert active Tab8 at 1
+0:03:20 Memory Pressure: Moderate
+0:03:20 Tab8 FinishNav79
+0:03:20 Tab8 PageLoad
+0:03:20 Tab8 StartNav80 #google #typed
+0:03:21 Tab8 FinishNav80
+0:03:22 Tab8 StartNav81 #google #renderer-script #link
+0:03:22 Tab8 FinishNav81
+0:03:23 Tab8 PageLoad #google
+0:03:23 Tab1 RemoveInfobar43
+0:03:23 Tab1 RenderProcessGone
+0:03:23 Browser1 Closed 2 tabs
+0:03:23 Widget Closed: BrowserWidget
+0:03:23 Widget Closed: RoundedOmniboxResultsFrameWindow
+0:03:23 Widget Closed: RoundedOmniboxResultsFrameWindow
+0:03:23 Shutdown
